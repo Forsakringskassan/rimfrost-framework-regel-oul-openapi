@@ -1,3 +1,9 @@
+## 0.0.6 (2026-12-09)
+
+### Bug Fixes
+
+-  Pin gradle 9.7.1 and disable renovate auto-upgrade ([a1db8](https://github.com/Forsakringskassan/rimfrost-framework-regel-oul-openapi/commit/a1db8ff36f89eaa) Lars Persson)  
+
 ## 0.0.4 (2026-10-26)
 
 ### Bug Fixes
